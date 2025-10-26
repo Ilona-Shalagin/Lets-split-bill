@@ -1,0 +1,104 @@
+body {
+    background-image: url("https://cdn.glitch.me/80fe74b1-e667-4233-90c4-2b4a8a4afcf5%2Ffood4.jpeg?v=1633989601054");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:left;
+    background-color:rgba(178, 243, 241, 0.28);
+    }
+    #container{
+        background-color:rgba(178, 243, 241, 0.28);
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width:600px;
+        height:725px;
+        border-radius: 40px;
+        color:white;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        font-family: 'Montserrat', sans-serif;
+        margin: 20px;
+        padding:20px;
+    }
+    h1{
+        align-self: center;
+        font-family: 'Montserrat', sans-serif;
+        color:#F7DBF0;
+    }
+    input{
+        font-family: 'Montserrat', sans-serif;
+        padding:5px;
+    }
+    #addTip{
+        background-color: #78DEC7;
+        border:none;
+        border-radius:10px;
+        padding:5px;
+        font-family: 'Montserrat', sans-serif;
+    }
+    #btn{
+        background-color: #F7DBF0;
+        padding: 10px;
+        border-radius: 10px;
+        border:none;
+        margin-top: 10px;
+    }
+    #tip{
+        font-family: 'Montserrat', sans-serif;
+        display:none;
+    }
+    #showTotalAmountToPay{
+        display: flex;
+    }
+    #billSplit,#totalTip,#totalAmount{
+        font-family: 'Montserrat', sans-serif;
+        background-color: rgba(147,198,142,0.9);
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid black;
+    }
+
+   @media all and ( max-width: 800px ) {
+        body{
+            width:700px;
+            height:900px;
+
+        }
+        #container{
+            width:650px;
+            margin-left: 20px;
+            height:880px;
+        }
+    }
+    
+    @media all and ( max-width: 480px ) {
+        body{
+            width:380px;
+        }
+        #container{
+            width:320px;
+            margin-right:50px ;
+        }
+        #billSplit,#totalTip,#totalAmount{
+            margin:5px;
+            width:50px;
+        }
+        form{
+            width:300px;
+            
+        }
+        h1{
+            font-size: 25px;
+        }
+        #addTip, #btn{
+            width:200px;
+        }
+        #tip{
+            width:200px;
+        }
+    
+    }
+    
